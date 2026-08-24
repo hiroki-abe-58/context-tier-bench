@@ -126,8 +126,10 @@ pytest -q
 
 ## Write-ups
 
-- [OpenVikingってなんだ？ — AIの記憶をlsとfindで辿るコンテキストDB](https://qiita.com/GeneLab_999) — the concept, the filesystem metaphor, and a walkthrough of getting it running
-- [OpenVikingの3階層コンテキストは本当にトークンを削るのか実測した](https://zenn.dev/genelab_999) — the measurement, in detail
+Both in Japanese.
+
+- [OpenVikingってなんだ？ — AIの記憶をlsとfindで辿るコンテキストDB](https://qiita.com/GeneLab_999/items/8f4868b162510ec1e0d2) — what a context database is, the filesystem metaphor behind it, and a walkthrough of getting OpenViking running
+- [OpenVikingの3階層コンテキストは本当にトークンを削るのか実測した](https://zenn.dev/genelab_999/articles/7b2c5b5210fdf9) — the measurement in detail, including what the numbers do not cover
 
 ## License
 
