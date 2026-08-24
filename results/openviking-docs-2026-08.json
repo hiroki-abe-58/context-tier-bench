@@ -1,0 +1,138 @@
+{
+  "schema_version": "1.0",
+  "generated_at": "2026-08-24T23:11:36+00:00",
+  "tokenizer": "huggingface:anthropic_tokenizer.json",
+  "corpus": {
+    "label": "en",
+    "n_files": 90,
+    "n_directories": 11,
+    "total_tokens": 355455,
+    "max_file_tokens": 32324,
+    "median_file_tokens": 2508
+  },
+  "per_target": [
+    {
+      "strategy": "full_dump",
+      "target": "agent-integrations/16-capability-reference.md",
+      "total_tokens": 355455,
+      "components": {
+        "corpus": 355455
+      }
+    },
+    {
+      "strategy": "flat_rag",
+      "target": "agent-integrations/16-capability-reference.md",
+      "total_tokens": 10240,
+      "components": {
+        "retrieved_chunks": 10240
+      },
+      "search_space_chunks": 744
+    },
+    {
+      "strategy": "tiered",
+      "target": "agent-integrations/16-capability-reference.md",
+      "total_tokens": 37324,
+      "components": {
+        "l0": 1000,
+        "l1": 4000,
+        "l2": 32324
+      }
+    },
+    {
+      "strategy": "full_dump",
+      "target": "guides/01-configuration.md",
+      "total_tokens": 355455,
+      "components": {
+        "corpus": 355455
+      }
+    },
+    {
+      "strategy": "flat_rag",
+      "target": "guides/01-configuration.md",
+      "total_tokens": 10240,
+      "components": {
+        "retrieved_chunks": 10240
+      },
+      "search_space_chunks": 744
+    },
+    {
+      "strategy": "tiered",
+      "target": "guides/01-configuration.md",
+      "total_tokens": 28254,
+      "components": {
+        "l0": 1000,
+        "l1": 4000,
+        "l2": 23254
+      }
+    },
+    {
+      "strategy": "full_dump",
+      "target": "api/05-sessions.md",
+      "total_tokens": 355455,
+      "components": {
+        "corpus": 355455
+      }
+    },
+    {
+      "strategy": "flat_rag",
+      "target": "api/05-sessions.md",
+      "total_tokens": 10240,
+      "components": {
+        "retrieved_chunks": 10240
+      },
+      "search_space_chunks": 744
+    },
+    {
+      "strategy": "tiered",
+      "target": "api/05-sessions.md",
+      "total_tokens": 20470,
+      "components": {
+        "l0": 1000,
+        "l1": 4000,
+        "l2": 15470
+      }
+    }
+  ],
+  "scaling": [
+    {
+      "label": "en",
+      "total_tokens": 355455,
+      "full_dump_tokens": 355455,
+      "tiered_tokens": 20470,
+      "saving_pct": 94.24
+    },
+    {
+      "label": "en + zh",
+      "total_tokens": 774447,
+      "full_dump_tokens": 774447,
+      "tiered_tokens": 22670,
+      "saving_pct": 97.07
+    },
+    {
+      "label": "en + zh + design",
+      "total_tokens": 928413,
+      "full_dump_tokens": 928413,
+      "tiered_tokens": 22770,
+      "saving_pct": 97.55
+    },
+    {
+      "label": "en + zh + design + superpowers",
+      "total_tokens": 939851,
+      "full_dump_tokens": 939851,
+      "tiered_tokens": 22870,
+      "saving_pct": 97.57
+    }
+  ],
+  "drilldown": [
+    {
+      "directory": ".",
+      "n_files": 90,
+      "n_chunks": 744
+    },
+    {
+      "directory": "api",
+      "n_files": 22,
+      "n_chunks": 226
+    }
+  ]
+}
